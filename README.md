@@ -1,16 +1,27 @@
-# React + Vite
+# Цифровой двойник теплицы
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Интерактивный симулятор условий выращивания пяти культур: томата, картофеля, огурца, моркови и капусты. Пользователь меняет параметры среды с помощью ползунков и получает условную оценку прогресса роста. Это демонстрационная модель, а не система агрономического мониторинга.
 
-Currently, two official plugins are available:
+## Стек
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19;
+- Vite;
+- React Router;
+- SweetAlert2.
 
-## React Compiler
+## Запуск
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Требуется установленный Node.js и npm. В корне проекта выполните:
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Vite выведет адрес локального сервера в терминал. Для production-сборки используйте `npm run build`, для локального просмотра собранной версии — `npm run preview`. Проверка стиля запускается командой `npm run lint`.
+
+## Структура
+
+- `src/pages/` — главная страница и страница выбранной культуры;
+- `src/components/` — карточки культур, ползунки и SVG-иллюстрации;
+- `src/data/plants/` — описания культур и их параметров.
